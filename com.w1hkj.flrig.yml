@@ -40,8 +40,8 @@ modules:
       - desktop-file-edit --set-icon=com.w1hkj.flrig /app/share/applications/flrig.desktop
     sources:
       - type: archive
-        url: https://www.w1hkj.org/files/flrig/flrig-2.0.12.tar.gz
-        sha256: c16dc007b68e7be5dab363381085d0bc5c8842906116ecd9e16ee75c9d5accbf
+        url: https://www.w1hkj.org/files/flrig/flrig-2.0.13a.tar.gz
+        sha256: bdebf4d7e92308efb4344c8a378bce5b50e08f1afd2c7e3aef936ccf82574ac9
         x-checker-data:
           type: anitya
           project-id: 9624
